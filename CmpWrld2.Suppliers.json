@@ -1,0 +1,41 @@
+[{
+  "_id": {
+    "$oid": "64ba537c9fbc4b6d8938a831"
+  },
+  "id": "supplier3",
+  "name": "Supplier C",
+  "phoneNumber": "555-555-5555",
+  "address": {
+    "city": "Minsk",
+    "street": "Gorovtsa",
+    "house": "22/1",
+    "office": "23a"
+  }
+},
+{
+  "_id": {
+    "$oid": "64ba537c9fbc4b6d8938a832"
+  },
+  "id": "supplier1",
+  "name": "Supplier A",
+  "phoneNumber": "123-456-7890",
+  "address": {
+    "city": "Minsk",
+    "street": "Korolya",
+    "house": "43"
+  }
+},
+{
+  "_id": {
+    "$oid": "64ba537c9fbc4b6d8938a833"
+  },
+  "id": "supplier2",
+  "name": "Supplier B",
+  "phoneNumber": "987-654-3210",
+  "address": {
+    "city": "Vitebsk",
+    "street": "Brovki",
+    "house": "2",
+    "office": "101"
+  }
+}]

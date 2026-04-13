@@ -1,0 +1,115 @@
+[{
+  "_id": {
+    "$oid": "64af124220630af2d4db9ccd"
+  },
+  "id": "product1",
+  "name": "Personal Computer",
+  "description": "A powerful desktop computer for personal use",
+  "tags": [
+    "computer",
+    "desktop",
+    "personal"
+  ],
+  "stock": 10,
+  "suppliers": [
+    {
+      "supplierId": {
+        "$oid": "64ba537c9fbc4b6d8938a831"
+      },
+      "price": 1000,
+      "date": {
+        "$date": "2023-02-10T00:00:00.000Z"
+      }
+    },
+    {
+      "supplierId": {
+        "$oid": "64ba537c9fbc4b6d8938a832"
+      },
+      "price": 1002,
+      "date": {
+        "$date": "2023-02-10T00:00:00.000Z"
+      }
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "64af124220630af2d4db9cce"
+  },
+  "id": "product2",
+  "name": "Printer",
+  "description": "A high-quality printer for home or office use",
+  "tags": [
+    "printer",
+    "office",
+    "home"
+  ],
+  "stock": 5,
+  "suppliers": [
+    {
+      "supplierId": {
+        "$oid": "64ba537c9fbc4b6d8938a833"
+      },
+      "price": 200,
+      "date": {
+        "$date": "2023-05-11T00:00:00.000Z"
+      }
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "64e23643e861bedf9c628557"
+  },
+  "id": "product11",
+  "name": "Personal Computer",
+  "stock": 10,
+  "tags": [
+    "computer",
+    "desktop",
+    "personal"
+  ],
+  "suppliers": [
+    {
+      "supplierId": {
+        "$oid": "64ba537c9fbc4b6d8938a831"
+      },
+      "price": 22,
+      "_id": {
+        "$oid": "64e23643e861bedf9c628558"
+      }
+    },
+    {
+      "supplierId": {
+        "$oid": "64ba537c9fbc4b6d8938a833"
+      },
+      "price": 33,
+      "_id": {
+        "$oid": "64e23643e861bedf9c628559"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69d9050a4993d5f5276bb2c9"
+  },
+  "id": "product_gamepad",
+  "name": "Game Controller",
+  "description": "Wireless game controller",
+  "tags": [
+    "Game",
+    "Peripheral",
+    "Wireless"
+  ],
+  "stock": 30,
+  "suppliers": [
+    {
+      "supplierId": "supplier_xinyuan",
+      "name": "Xinyuan Electronics",
+      "price": 89.9
+    }
+  ],
+  "lastRestockSupplier": "Xinyuan Electronics"
+}]
